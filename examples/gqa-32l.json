@@ -1,0 +1,6 @@
+{
+  "layers": 32,
+  "query_heads": 32,
+  "kv_heads": 8,
+  "head_dim": 128
+}
